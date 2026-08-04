@@ -1,41 +1,79 @@
-# Hi, I'm Aheleebag 👋
+# Hi, I'm Ahelee Bag 👋
 
-I’m building a strong foundation in programming and core computer science,
-starting from the basics and improving step by step through consistent practice.
-
----
-
-## About
-- Currently at an early stage of my software development journey
-- Focused on fundamentals: problem-solving, data structures, and core CS
-- Interested in backend systems and low-level understanding
-- Avoiding shortcuts and prioritizing long-term growth
+**Computer Science Undergraduate @ SRM Institute of Science and Technology**
+💻 Passionate about building strong computer science fundamentals and solving real-world problems through software.
 
 ---
 
-## What I'm Learning
-- Programming in C++ (from fundamentals)
-- Data Structures & Algorithms
-- Core Computer Science: OOPS, OS, DBMS, Computer Networks
-- Using Git & GitHub as part of daily practice
+## 👩‍💻 About Me
+
+I'm currently focused on developing a solid foundation in computer science by studying concepts from first principles and applying them through practical projects.
+
+I enjoy learning how software works under the hood and continuously improve my problem-solving skills through consistent practice.
+
+### 🌱 Currently Learning
+
+* C++ Programming
+* Data Structures & Algorithms
+* Object-Oriented Programming (OOP)
+* Database Management Systems (DBMS)
+* Operating Systems
+* Computer Networks
+* Git & GitHub
 
 ---
 
-## Current Level
-- Programming: Beginner
-- DSA: Beginner
-- Systems & CS fundamentals: Beginner
+## 🚀 Current Focus
+
+* Strengthening programming fundamentals
+* Improving problem-solving skills
+* Building backend development projects
+* Writing clean, maintainable code
+* Exploring Artificial Intelligence and Machine Learning
 
 ---
 
-## How I Work
-- Learn concepts from first principles
-- Write simple, readable code
-- Practice consistently rather than rushing topics
-- Improve one concept at a time
+## 🛠️ Tech Stack
+
+**Languages**
+
+* C++
+* Java
+* Python
+* SQL
+* HTML • CSS • JavaScript
+
+**Tools**
+
+* Git
+* GitHub
+* VS Code
+* MySQL
 
 ---
 
-## Long-Term Goal
-To become a strong software engineer with solid fundamentals,
-capable of working on complex systems through clear thinking and discipline.
+## 📂 Featured Projects
+
+* 📚 **GotYourBack** – Campus item lending and borrowing platform.
+* 🏠 **HostelCare** – Hostel management system built as a DBMS project.
+* 🌐 **Portfolio Website** – Personal portfolio showcasing projects and skills.
+
+---
+
+## 📈 Goals for 2026–2028
+
+* Build strong computer science fundamentals.
+* Solve Data Structures & Algorithms problems consistently.
+* Contribute to meaningful software projects.
+* Gain practical experience through internships.
+* Continue learning backend development, AI, and software engineering best practices.
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn
+* Portfolio
+* Email
+
+Thanks for visiting my profile! I'm always learning, building, and improving one step at a time.
